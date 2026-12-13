@@ -1,0 +1,26 @@
+{
+  "Linear Regression": [
+    "year",
+    "log_energy",
+    "log_population",
+    "log_gdp"
+  ],
+  "Random Forest": [
+    "year",
+    "log_energy",
+    "log_population",
+    "log_gdp",
+    "log_energy_per_capita",
+    "log_gdp_per_capita",
+    "log_energy_intensity"
+  ],
+  "Gradient Boosting": [
+    "year",
+    "log_energy",
+    "log_population",
+    "log_gdp",
+    "log_energy_per_capita",
+    "log_gdp_per_capita",
+    "log_energy_intensity"
+  ]
+}

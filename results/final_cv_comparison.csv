@@ -1,0 +1,4 @@
+Model,Inputs,CV RMSE,RMSE sd,CV MAE,CV R2,CV MAPE %,Explainability
+Linear Regression,"year, log_energy, log_population",39.25151013224196,14.712796737884766,15.487445729457983,0.9501406830905024,26.939699993839504,High: one elasticity per input
+Gradient Boosting,"year, log_energy, log_population, log_gdp, log_energy_per_capita, log_gdp_per_capita, log_energy_intensity",192.1146403804212,264.6976812286662,52.660575622857586,0.8291373836636657,30.86519993741458,Medium: feature importances only
+Random Forest,"year, log_energy, log_population, log_gdp, log_energy_per_capita, log_gdp_per_capita, log_energy_intensity",209.3469474351155,254.24455274108362,56.124088519157965,0.7708620648016578,31.56460223624959,Medium: feature importances only

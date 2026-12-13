@@ -1,0 +1,165 @@
+country,split
+Afghanistan,train
+Albania,train
+Algeria,train
+Angola,train
+Argentina,train
+Armenia,train
+Australia,train
+Austria,train
+Azerbaijan,train
+Bahrain,test
+Bangladesh,train
+Barbados,train
+Belarus,test
+Belgium,train
+Benin,train
+Bolivia,test
+Bosnia and Herzegovina,test
+Botswana,train
+Brazil,test
+Bulgaria,test
+Burkina Faso,train
+Burundi,train
+Cambodia,train
+Cameroon,train
+Canada,test
+Cape Verde,train
+Central African Republic,train
+Chad,train
+Chile,train
+China,test
+Colombia,test
+Comoros,test
+Congo,train
+Costa Rica,train
+Cote d'Ivoire,train
+Croatia,train
+Cuba,train
+Cyprus,train
+Czechia,train
+Democratic Republic of Congo,train
+Denmark,train
+Djibouti,train
+Dominica,train
+Dominican Republic,train
+Ecuador,train
+Egypt,train
+El Salvador,train
+Equatorial Guinea,train
+Estonia,train
+Eswatini,train
+Ethiopia,train
+Finland,test
+France,train
+Gabon,train
+Gambia,train
+Georgia,test
+Germany,test
+Ghana,train
+Greece,train
+Guatemala,train
+Guinea,test
+Guinea-Bissau,train
+Haiti,train
+Honduras,train
+Hong Kong,train
+Hungary,train
+Iceland,test
+India,train
+Indonesia,train
+Iran,train
+Iraq,train
+Ireland,train
+Israel,train
+Italy,train
+Jamaica,train
+Japan,test
+Jordan,train
+Kazakhstan,train
+Kenya,test
+Kuwait,train
+Kyrgyzstan,train
+Laos,train
+Latvia,train
+Lebanon,train
+Lesotho,train
+Liberia,test
+Libya,train
+Lithuania,train
+Luxembourg,train
+Madagascar,train
+Malawi,train
+Malaysia,train
+Mali,train
+Malta,train
+Mauritania,train
+Mauritius,test
+Mexico,train
+Moldova,train
+Mongolia,test
+Montenegro,train
+Morocco,train
+Mozambique,test
+Myanmar,train
+Namibia,train
+Nepal,train
+Netherlands,test
+New Zealand,train
+Nicaragua,train
+Niger,train
+Nigeria,train
+North Korea,train
+North Macedonia,train
+Norway,train
+Oman,train
+Pakistan,train
+Palestine,test
+Panama,train
+Paraguay,train
+Peru,train
+Philippines,train
+Poland,train
+Portugal,train
+Qatar,train
+Romania,train
+Russia,train
+Rwanda,train
+Saint Lucia,train
+Sao Tome and Principe,train
+Saudi Arabia,train
+Senegal,train
+Serbia,train
+Seychelles,test
+Sierra Leone,test
+Singapore,train
+Slovakia,test
+Slovenia,test
+South Africa,train
+South Korea,train
+Spain,train
+Sri Lanka,test
+Sweden,train
+Switzerland,train
+Syria,train
+Taiwan,train
+Tajikistan,train
+Tanzania,test
+Thailand,train
+Togo,train
+Trinidad and Tobago,train
+Tunisia,train
+Turkey,train
+Turkmenistan,train
+Uganda,test
+Ukraine,train
+United Arab Emirates,train
+United Kingdom,test
+United States,train
+Uruguay,test
+Uzbekistan,train
+Venezuela,train
+Vietnam,test
+Yemen,train
+Zambia,train
+Zimbabwe,train

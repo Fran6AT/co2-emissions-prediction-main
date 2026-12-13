@@ -1,0 +1,46 @@
+{
+  "chosen_model": "Linear Regression",
+  "selected_features": {
+    "Linear Regression": [
+      "year",
+      "log_energy",
+      "log_population"
+    ],
+    "Random Forest": [
+      "year",
+      "log_energy",
+      "log_population",
+      "log_gdp",
+      "log_energy_per_capita",
+      "log_gdp_per_capita",
+      "log_energy_intensity"
+    ],
+    "Gradient Boosting": [
+      "year",
+      "log_energy",
+      "log_population",
+      "log_gdp",
+      "log_energy_per_capita",
+      "log_gdp_per_capita",
+      "log_energy_intensity"
+    ]
+  },
+  "best_params": {
+    "Linear Regression": {
+      "regressor__polynomialfeatures__degree": 1,
+      "regressor__ridge__alpha": 10
+    },
+    "Random Forest": {
+      "regressor__max_depth": 20,
+      "regressor__max_features": 1.0,
+      "regressor__min_samples_leaf": 1,
+      "regressor__n_estimators": 300
+    },
+    "Gradient Boosting": {
+      "regressor__learning_rate": 0.1,
+      "regressor__max_depth": 5,
+      "regressor__n_estimators": 500,
+      "regressor__subsample": 1.0
+    }
+  }
+}
