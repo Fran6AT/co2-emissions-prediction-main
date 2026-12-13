@@ -1,0 +1,110 @@
+{
+  "model": "Log–log Ridge regression (alpha = 10) on year, log energy supply and log population",
+  "target": "Annual territorial CO2 emissions excluding land-use change (Mt)",
+  "data": "Our World in Data CO2 dataset, 164 countries, 1990–2022 (complete cases)",
+  "test_performance_unseen_countries": {
+    "R2": 0.951,
+    "median_abs_pct_error": 15.1,
+    "share_within_25pct": 68.7
+  },
+  "accuracy_by_group_median_pct_error": {
+    "by_size": {
+      "< 1 Mt": 27.5,
+      "1–10 Mt": 19.6,
+      "10–100 Mt": 14.3,
+      "100–1,000 Mt": 10.6,
+      "> 1,000 Mt": 6.2
+    },
+    "by_income": {
+      "Lowest 25%": 20.2,
+      "Lower-middle": 14.6,
+      "Upper-middle": 12.6,
+      "Highest 25%": 15.8
+    },
+    "bias_by_energy_mix_pct": {
+      "Cleanest 20%": 47.3,
+      "Clean": 10.1,
+      "Middle": -0.1,
+      "Carbon-heavy": -9.9,
+      "Most carbon-heavy 20%": -26.6
+    }
+  },
+  "prediction_interval_80pct_factor_by_predicted_size": {
+    "< 1 Mt": 2.0,
+    "1–10 Mt": 1.44,
+    "10–100 Mt": 1.36,
+    "> 100 Mt": 1.34
+  },
+  "intended_uses": [
+    "Flag reported figures that need checking",
+    "Teaching and what-if scenarios",
+    "Provisional order-of-magnitude estimates, labelled, with a range"
+  ],
+  "prohibited_uses": [
+    "Replacing national inventories",
+    "Ranking or blaming countries",
+    "Compliance, carbon pricing or climate-finance decisions"
+  ],
+  "not_covered": [
+    "Andorra",
+    "Anguilla",
+    "Antarctica",
+    "Antigua and Barbuda",
+    "Aruba",
+    "Bahamas",
+    "Belize",
+    "Bermuda",
+    "Bhutan",
+    "Bonaire Sint Eustatius and Saba",
+    "British Virgin Islands",
+    "Brunei",
+    "Christmas Island",
+    "Cook Islands",
+    "Curacao",
+    "East Timor",
+    "Eritrea",
+    "Faroe Islands",
+    "Fiji",
+    "French Guiana",
+    "French Polynesia",
+    "Greenland",
+    "Grenada",
+    "Guadeloupe",
+    "Guyana",
+    "Kiribati",
+    "Liechtenstein",
+    "Macao",
+    "Maldives",
+    "Marshall Islands",
+    "Martinique",
+    "Mayotte",
+    "Micronesia (country)",
+    "Monaco",
+    "Montserrat",
+    "Nauru",
+    "New Caledonia",
+    "Niue",
+    "Palau",
+    "Papua New Guinea",
+    "Reunion",
+    "Saint Helena",
+    "Saint Kitts and Nevis",
+    "Saint Pierre and Miquelon",
+    "Saint Vincent and the Grenadines",
+    "Samoa",
+    "San Marino",
+    "Sint Maarten (Dutch part)",
+    "Solomon Islands",
+    "Somalia",
+    "South Sudan",
+    "Sudan",
+    "Suriname",
+    "Tonga",
+    "Turks and Caicos Islands",
+    "Tuvalu",
+    "Vanuatu",
+    "Vatican",
+    "Wallis and Futuna"
+  ],
+  "licence_of_inputs": "CC BY 4.0 (Our World in Data); third-party sources keep their own terms"
+}

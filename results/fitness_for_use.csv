@@ -1,0 +1,6 @@
+Use,Accuracy needed (assumption),Achieved on unseen countries,Verdict
+Flag implausible reported figures,"Most estimates within ±25%, reliable 80% range",69% within ±25%; range coverage ≈ 80%,"Fit, with energy-mix warning"
+Teaching and what-if scenarios,Correct direction and sensible size of effects,"Elasticities 0.96 (energy), 0.07 (population)",Fit
+Provisional order-of-magnitude estimate,Within ±50% almost always,88% within ±50%,Fit if labelled provisional with its range
+Replace a national inventory or fill a reported series,"Within ±5–10%, like inventories",38% within ±10%,Not fit
+"Rank, compare or blame countries; compliance, taxes or climate finance",Unbiased for every country,Systematic bias by energy mix (+47% / −27%),Not fit: must not be used

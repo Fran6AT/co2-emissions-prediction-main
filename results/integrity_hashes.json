@@ -1,0 +1,6 @@
+{
+  "co2_clean_1990_2022.csv": "1e6827b05c32a07a43901a2242614bf7e7dface08dcf9cc3a80d74c1dd99ee3a",
+  "co2_features_1990_2022.csv": "16420566293fce50ce2fea2595b88828713128d2635c102fc76a7d0163df90a7",
+  "tuned_models.joblib": "ec1b4282a4685a1d0592474d3be08664d35803dd6d6518dd5984ad9df45fe1a3",
+  "baseline_models.joblib": "262e0b45a0f13405ae5a023fdcc17facaaa3a6303d0912beaf44192f7a1ac5ee"
+}
